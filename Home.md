@@ -18,7 +18,7 @@ REQUERIMIENTOS MÍNIMOS del proyecto completo
 
 
 
-	Sprint 0                (Inicio: 26/05/2022 -- Fin: 13/06/2022)  # ok
+	Sprint 0                (Inicio: 26/05/2022 -- Fin: 13/06/2022)  # # ok
 
 	Sprint 1	        (Inicio: 27/06/2022 -- Fin: 08/08/2022)
 
