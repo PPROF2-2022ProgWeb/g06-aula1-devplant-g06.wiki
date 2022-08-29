@@ -18,26 +18,27 @@ REQUERIMIENTOS MÍNIMOS del proyecto completo
 
 
 
-	Sprint 0                (Inicio: 26/05/2022 -- Fin: 13/06/2022)  # # ok
+	Sprint 0                (Inicio: 26/05/2022 -- Fin: 13/06/2022)  **ok**
+
 
 	Sprint 1	        (Inicio: 27/06/2022 -- Fin: 08/08/2022)
 
 > 	IMPLEMENTACIÓN FRONTEND 
-Convertir los archivos .html del proyecto previo, en una SPA de Angular con módulos (Layouts y Pages por ejemplo) con sus components correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD) # ok
-* o	Crear módulos y componentes para la enda virtual o ecommerce. (PRODUCTO o SERVICIOS, PRODUCTO INDIVIDUAL, COMPRA). # ok
-* o	Incorporar la navegabilidad de la aplicación mediante Roung con Angular. # ok
-* o	Crear una branch FEATURE, para realizar nuestros cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP # ok
+Convertir los archivos .html del proyecto previo, en una SPA de Angular con módulos (Layouts y Pages por ejemplo) con sus components correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD) **ok**
+* o	Crear módulos y componentes para la enda virtual o ecommerce. (PRODUCTO o SERVICIOS, PRODUCTO INDIVIDUAL, COMPRA). **ok**
+* o	Incorporar la navegabilidad de la aplicación mediante Roung con Angular. **ok**
+* o	Crear una branch FEATURE, para realizar nuestros cambios que no se encuentran aún en condiciones de incorporarse a la branch DEVELOP **ok**
 
 	Sprint 2             (Inicio: 15/08/2022 -- Fin: 29/08/2022)
 
                 DISEÑO DE BASE DE DATOS
-* o	Crear MER # ok
-* o	Crear DER # ok
+* o	Crear MER **ok**
+* o	Crear DER **ok**
 * o	Crear un Diagrama de Clases
-* o	Crear un Diagrama de Casos de Uso # ok
-* o	Script sql # ok
+* o	Crear un Diagrama de Casos de Uso **ok**
+* o	Script sql **ok**
 
-	Sprint 3          (Inicio: 29/08/2022 -- Fin: 19/09/2022)
+	Sprint 3          (Inicio: 29/08/2022 -- Fin: 19/09/2022)   **.....TRABAJANDO.....**
 
 
 * o	Definición del backend y funcionalidad en los módulos 
