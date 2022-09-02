@@ -34,7 +34,7 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
                 DISEÑO DE BASE DE DATOS
 * o	Crear MER **ok**
 * o	Crear DER **ok**
-* o	Crear un Diagrama de Clases
+* o	Crear un Diagrama de Clases**ok**
 * o	Crear un Diagrama de Casos de Uso **ok**
 * o	Script sql **ok**
 
