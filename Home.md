@@ -41,10 +41,10 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
 	Sprint 3          (Inicio: 29/08/2022 -- Fin: 19/09/2022)   **.....TRABAJANDO.....**
 
 
-* o	Definición del backend y funcionalidad en los módulos ** ok**
-* o	Registro de usuario ** ok**
-* o	Login de usuario ** ok**
-* o	Tablero de control o Dashboard con módulos planteados ** ok**
+* o	Definición del backend y funcionalidad en los módulos **ok**
+* o	Registro de usuario **ok**
+* o	Login de usuario **ok**
+* o	Tablero de control o Dashboard con módulos planteados **ok**
 
 
 	Sprint 4 y 5       (Inicio: 17/10/2022  -- Fin: 16/11/2022) 
@@ -52,7 +52,7 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
 * o    Validaciones con Angular: servicios - inyección de dependencias.
 * o    Tablero de control para usuarios: Mostrar catálogo (mínimo 2 productos o servicios o suscripción). Seleccionar para comprar. Simular Pago con API Mercado Pago o API similar
 * o    Tablero de control  administrador CRUD básico funcional de producto y cliente.
-* o    Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. ** ok**
+* o    Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. **ok**
 * o    Actualizado todo el proyecto en GitHub como respaldo  
 * o    Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.
 
