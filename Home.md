@@ -41,27 +41,21 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
 	Sprint 3          (Inicio: 29/08/2022 -- Fin: 19/09/2022)   **.....TRABAJANDO.....**
 
 
-* o	Definición del backend y funcionalidad en los módulos 
-* o	Registro de usuario 
-* o	Login de usuario 
-* o	Tablero de control o Dashboard con módulos planteados 
+* o	Definición del backend y funcionalidad en los módulos ** ok**
+* o	Registro de usuario ** ok**
+* o	Login de usuario ** ok**
+* o	Tablero de control o Dashboard con módulos planteados ** ok**
 
 
-	Sprint 4          (Inicio: 26/09/2022 -- Fin: 17/10/2022)
-
+	Sprint 4 y 5       (Inicio: 17/10/2022  -- Fin: 16/11/2022) 
  
-(front + back integrado) 
+* o    Validaciones con Angular: servicios - inyección de dependencias.
+* o    Tablero de control para usuarios: Mostrar catálogo (mínimo 2 productos o servicios o suscripción). Seleccionar para comprar. Simular Pago con API Mercado Pago o API similar
+* o    Tablero de control  administrador CRUD básico funcional de producto y cliente.
+* o    Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. ** ok**
+* o    Actualizado todo el proyecto en GitHub como respaldo  
+* o    Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.
 
-* o	Validaciones con Angular: servicios - inyección de dependencias. 
-* o	Tablero de control (Dashboard) funcional 
-* o	Token  
-
-	Sprint 5 (Inicio: 24/10/2022 -- Fin: 14/11/2022) 
-
-> Funcionalidades completas front/back
-
-* o       Circuito completo de catálogo, selección, búsqueda, registro y compra 
-* o       Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. 
-* o       Publicar en Servidor Remoto Actualizado todo el proyecto en GitHub como respaldo 
-* o       Demo final en video con parcipación de todo el equipo (subirlo a la rama Develop)
+* o    OPCIONALES: modificar datos de perfil. Sitio publicado en Servidor Remoto 
+Tener en cuenta que debe estar en rama main.
 
