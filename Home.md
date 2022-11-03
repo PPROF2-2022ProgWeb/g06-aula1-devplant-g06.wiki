@@ -47,7 +47,7 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
 * o	Tablero de control o Dashboard con módulos planteados **ok**
 
 
-	Sprint 4 y 5       (Inicio: 17/10/2022  -- Fin: 16/11/2022) 
+	Sprint 4       (Inicio: 17/10/2022  -- Fin: 16/11/2022) 
  
 * o    Validaciones con Angular: servicios - inyección de dependencias.
 * o    Tablero de control para usuarios: Mostrar catálogo (mínimo 2 productos o servicios o suscripción). Seleccionar para comprar. Simular Pago con API Mercado Pago o API similar
