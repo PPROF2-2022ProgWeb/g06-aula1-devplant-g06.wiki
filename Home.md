@@ -21,7 +21,7 @@ REQUERIMIENTOS MÍNIMOS del proyecto completo
 	Sprint 0                (Inicio: 26/05/2022 -- Fin: 13/06/2022)  **ok**
 
 
-	Sprint 1	        (Inicio: 27/06/2022 -- Fin: 08/08/2022)
+	Sprint 1	        (Inicio: 27/06/2022 -- Fin: 08/08/2022) **ok**
 
 > 	IMPLEMENTACIÓN FRONTEND 
 Convertir los archivos .html del proyecto previo, en una SPA de Angular con módulos (Layouts y Pages por ejemplo) con sus components correspondientes. (HOME, REGISTRO, LOGIN, DASHBOARD) **ok**
@@ -49,11 +49,11 @@ Convertir los archivos .html del proyecto previo, en una SPA de Angular con mód
 
 	Sprint 4       (Inicio: 17/10/2022  -- Fin: 16/11/2022) 
  
-* o    Validaciones con Angular: servicios - inyección de dependencias.
+* o    Validaciones con Angular: servicios - inyección de dependencias. **ok**
 * o    Tablero de control para usuarios: Mostrar catálogo (mínimo 2 productos o servicios o suscripción). Seleccionar para comprar. Simular Pago con API Mercado Pago o API similar
-* o    Tablero de control  administrador CRUD básico funcional de producto y cliente.
+* o    Tablero de control  administrador CRUD básico funcional de producto y cliente.    **en proceso**
 * o    Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. **ok**
-* o    Actualizado todo el proyecto en GitHub como respaldo  
+* o    Actualizado todo el proyecto en GitHub como respaldo  **ok**
 * o    Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.
 
 * o    OPCIONALES: modificar datos de perfil. Sitio publicado en Servidor Remoto 
